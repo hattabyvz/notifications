@@ -1,0 +1,9 @@
+{
+  "notifications": [
+    {
+      "id": 1,
+      "title": "🎉 Yeni Duyuru",
+      "message": "Merhaba, bu benim ilk bildirimim."
+    }
+  ]
+}
