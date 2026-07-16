@@ -1,14 +1,14 @@
 {
   "notifications": [
     {
-      "id": "v5-1752700000001",
+      "id": "notif-001",
       "enabled": true,
-      "title": "🎉 Yeni Kampanya",
-      "message": "Lovable Sınırsız Kredi bugün indirime girdi. Detaylar için tıklayın.",
+      "title": "🎉 Hoş Geldiniz",
+      "message": "Lovable Sınırsız hesabınızı başarıyla aktifleştirdiniz. Güncellemeleri buradan takip edebilirsiniz.",
       "severity": "info",
-      "url": "https://seninsite.com",
-      "startsAt": "2026-07-17T00:00:00.000Z",
-      "endsAt": "2027-12-31T23:59:59.000Z"
+      "url": "https://google.com",
+      "startsAt": "2026-01-01T00:00:00.000Z",
+      "endsAt": "2035-12-31T23:59:59.000Z"
     }
   ]
 }
