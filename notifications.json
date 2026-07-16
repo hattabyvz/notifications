@@ -1,9 +1,14 @@
 {
   "notifications": [
     {
-      "id": 1,
-      "title": "🎉 Yeni Duyuru",
-      "message": "Merhaba, bu benim ilk bildirimim."
+      "id": "v5-1752700000001",
+      "enabled": true,
+      "title": "🎉 Yeni Kampanya",
+      "message": "Lovable Sınırsız Kredi bugün indirime girdi. Detaylar için tıklayın.",
+      "severity": "info",
+      "url": "https://seninsite.com",
+      "startsAt": "2026-07-17T00:00:00.000Z",
+      "endsAt": "2027-12-31T23:59:59.000Z"
     }
   ]
 }
